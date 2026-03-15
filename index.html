@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>TechCore | Loja de Informática</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-inner">
+      <a href="#" class="logo">
+        <span class="logo-icon">⚡</span>
+        <span class="logo-text">Tech<strong>Core</strong></span>
+      </a>
+      <nav class="nav-links" id="navLinks">
+        <a href="#inicio">Início</a>
+        <a href="#produtos">Produtos</a>
+        <a href="#servicos">Serviços</a>
+        <a href="#contato">Contato</a>
+      </nav>
+      <button class="btn-primary nav-cta" onclick="abrirWhatsApp()">Orçamento</button>
+      <button class="hamburger" id="hamburger" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero" id="inicio">
+    <div class="hero-bg">
+      <img
+        src="https://images.unsplash.com/photo-1593640408182-31c228bdc5f4?w=1600&auto=format&fit=crop&q=80"
+        alt="Setup gamer moderno"
+        class="hero-img"
+      />
+      <div class="hero-overlay"></div>
+    </div>
+    <div class="container hero-content">
+      <div class="hero-badge">🔥 Novidades 2025</div>
+      <h1 class="hero-title">Tecnologia que<br /><span class="gradient-text">transforma seu mundo</span></h1>
+      <p class="hero-sub">Produtos premium, assistência técnica especializada e os melhores preços da região. Do gamer ao profissional, temos o que você precisa.</p>
+      <div class="hero-actions">
+        <a href="#produtos" class="btn-primary btn-lg">Ver Produtos</a>
+        <a href="#servicos" class="btn-outline btn-lg">Nossos Serviços</a>
+      </div>
+      <div class="hero-stats">
+        <div class="stat"><strong>500+</strong><span>Produtos</span></div>
+        <div class="stat-divider"></div>
+        <div class="stat"><strong>2.000+</strong><span>Clientes</span></div>
+        <div class="stat-divider"></div>
+        <div class="stat"><strong>10 anos</strong><span>de experiência</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FEATURES STRIP -->
+  <section class="features-strip">
+    <div class="container features-grid">
+      <div class="feature-item">
+        <span class="feature-icon">🚚</span>
+        <div><strong>Entrega Rápida</strong><p>Para toda a região</p></div>
+      </div>
+      <div class="feature-item">
+        <span class="feature-icon">🛡️</span>
+        <div><strong>Garantia Total</strong><p>12 meses nos produtos</p></div>
+      </div>
+      <div class="feature-item">
+        <span class="feature-icon">🔧</span>
+        <div><strong>Suporte Técnico</strong><p>Especialistas à disposição</p></div>
+      </div>
+      <div class="feature-item">
+        <span class="feature-icon">💳</span>
+        <div><strong>Parcelamento</strong><p>Em até 12x sem juros</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PRODUTOS -->
+  <section class="section produtos-section" id="produtos">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Catálogo</span>
+        <h2 class="section-title">Nossos <span class="gradient-text">Produtos</span></h2>
+        <p class="section-sub">Seleção premium de hardware e periféricos para todos os perfis</p>
+      </div>
+      <div class="filter-tabs" id="filterTabs">
+        <button class="filter-btn active" data-category="todos">Todos</button>
+        <button class="filter-btn" data-category="notebooks">Notebooks</button>
+        <button class="filter-btn" data-category="hardware">Hardware</button>
+        <button class="filter-btn" data-category="perifericos">Periféricos</button>
+        <button class="filter-btn" data-category="monitores">Monitores</button>
+      </div>
+      <div class="produtos-grid" id="produtosGrid"></div>
+    </div>
+  </section>
+
+  <!-- SERVIÇOS -->
+  <section class="section servicos-section" id="servicos">
+    <div class="container servicos-inner">
+      <div class="servicos-text">
+        <span class="section-tag">Assistência</span>
+        <h2 class="section-title">Serviços <span class="gradient-text">Especializados</span></h2>
+        <p class="section-sub">Nossa equipe técnica certificada resolve qualquer problema com rapidez e qualidade.</p>
+        <div class="servicos-list" id="servicosList"></div>
+        <button class="btn-primary btn-lg" onclick="abrirWhatsApp()">Agendar via WhatsApp</button>
+      </div>
+      <div class="servicos-img-wrap">
+        <img
+          src="https://images.unsplash.com/photo-1597872200969-2b65d56bd16b?w=700&auto=format&fit=crop&q=80"
+          alt="Técnico em manutenção de computador"
+          class="servicos-img"
+        />
+        <div class="servicos-badge">
+          <span class="badge-num">98%</span>
+          <span class="badge-label">de satisfação</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTATO -->
+  <section class="section contato-section" id="contato">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Fale Conosco</span>
+        <h2 class="section-title">Entre em <span class="gradient-text">Contato</span></h2>
+        <p class="section-sub">Estamos prontos para atender você presencialmente ou pelo WhatsApp</p>
+      </div>
+      <div class="contato-grid">
+        <div class="contato-card">
+          <div class="contato-icon">📍</div>
+          <h3>Endereço</h3>
+          <p>Rua da Tecnologia, 1024<br />Centro — Itabira, MG<br />CEP: 35900-000</p>
+        </div>
+        <div class="contato-card">
+          <div class="contato-icon">📞</div>
+          <h3>Telefone</h3>
+          <p>(31) 98765-4321<br />(31) 3321-1234<br />WhatsApp disponível</p>
+        </div>
+        <div class="contato-card">
+          <div class="contato-icon">🕐</div>
+          <h3>Horário</h3>
+          <p>Segunda a Sexta<br />08h às 18h<br />Sábado: 08h às 13h</p>
+        </div>
+        <div class="contato-card contato-cta">
+          <div class="contato-icon">💬</div>
+          <h3>Orçamento Rápido</h3>
+          <p>Receba seu orçamento em minutos pelo WhatsApp</p>
+          <button class="btn-whatsapp" onclick="abrirWhatsApp()">
+            <svg viewBox="0 0 24 24" fill="currentColor" width="20" height="20">
+              <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
+            </svg>
+            Solicitar Orçamento
+          </button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <a href="#" class="logo">
+          <span class="logo-icon">⚡</span>
+          <span class="logo-text">Tech<strong>Core</strong></span>
+        </a>
+        <p>Sua loja de informática de confiança em Itabira e região.</p>
+      </div>
+      <div class="footer-links">
+        <h4>Navegação</h4>
+        <a href="#inicio">Início</a>
+        <a href="#produtos">Produtos</a>
+        <a href="#servicos">Serviços</a>
+        <a href="#contato">Contato</a>
+      </div>
+      <div class="footer-links">
+        <h4>Serviços</h4>
+        <a href="#servicos">Manutenção</a>
+        <a href="#servicos">Formatação</a>
+        <a href="#servicos">Upgrade</a>
+        <a href="#servicos">Limpeza</a>
+      </div>
+      <div class="footer-contact">
+        <h4>Contato</h4>
+        <p>📞 (31) 98765-4321</p>
+        <p>📍 Itabira, MG</p>
+        <p>✉️ contato@techcore.com.br</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="container">
+        <p>© 2025 TechCore Informática. Todos os direitos reservados.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- WHATSAPP FLUTUANTE -->
+  <button class="whatsapp-float" onclick="abrirWhatsApp()" aria-label="WhatsApp">
+    <svg viewBox="0 0 24 24" fill="currentColor" width="28" height="28">
+      <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
+    </svg>
+  </button>
+
+  <script src="script.js"></script>
+</body>
+</html>
